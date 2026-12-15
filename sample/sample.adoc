@@ -1,0 +1,47 @@
+= Hands-On Serving
+Jane Doe
+:doctype: book
+:toc:
+
+[preface]
+== Preface
+
+Large language models have gone from research curiosities to production-critical infrastructure in a shockingly short time. This paragraph is long enough to be justified and hyphenated across several lines, so that the texture of the page can be judged by eye against a printed book.
+
+== Introduction to Model Serving
+
+At its core, model serving is a process that addresses the challenge of making AI models accessible to end users, applications, and systems.
+
+=== Anatomy of a Model
+
+We view models as composed of three types of files: data, architecture, and execution code.
+
+[source,python]
+----
+model = TheModelClass(*args, **kwargs)  # initialize model
+model.load_state_dict(torch.load("model_weights.pt"))
+pred = model(inputs)
+----
+
+TIP: Store a model's architecture and data in separate files.
+
+NOTE: This element signifies a general note.
+
+WARNING: This element indicates a warning or caution.
+
+.Fundamental differences between model training and serving
+[%header,cols="1,2,2"]
+|===
+|Aspect |Training |Serving
+|Objective |Learn parameters |Generate predictions
+|Computation |Backpropagation |Forward pass only
+|===
+
+
+****
+Sidebar text with a short remark on cost-to-serve.
+****
+
+==== A fourth level
+
+Text with `inline code`, _italics_ and *bold*.

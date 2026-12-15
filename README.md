@@ -1,0 +1,31 @@
+# aldvs-themes
+
+Themes for [aldvs](https://github.com/dihedron/aldvs).
+
+```
+source/<theme>/v<version>/   the theme, expanded on disk (theme.yaml, pdf.yaml, html.css, fonts/)
+themes/<theme>-<version>.zip the packs, made by build.sh
+themes.json                  the index: name, version, url, sha256 of each pack
+sample/                      a document to try a theme on
+```
+
+## Use
+
+```sh
+aldvs document compile -f pdf --theme-dir https://raw.githubusercontent.com/dihedron/aldvs-themes/main \
+  --theme oreilly@1.0.0 sample/sample.adoc
+```
+
+## Themes
+
+| Theme | Description |
+| --- | --- |
+| `oreilly` | Technical-book interior: 7 x 9.1875 in, justified Crimson Pro text, Fira Sans Condensed headings, Ubuntu Mono listings, grey admonitions, folio and section title in the foot. Inspired by the look of O'Reilly books; no artwork or trademark of O'Reilly Media is included. |
+
+Fonts: Crimson Pro and Fira Sans Condensed (SIL OFL 1.1), Ubuntu Mono (Ubuntu Font Licence 1.0); the licence texts are in each `fonts/` directory.
+
+Known gaps against the printed look are listed as aldvs backlog item B-54.
+
+## Release a version
+
+Add `source/<theme>/vX.Y.Z/`, run `./build.sh`, commit the zips and `themes.json`.

@@ -1,0 +1,134 @@
+page:
+  size: 7in x 9.1875in
+  margin: { top: 21mm, right: 20mm, bottom: 24mm, left: 20mm, inner: 22mm, outer: 18mm }
+  numbering:
+    front: roman
+
+text:
+  font: default-serif-font
+  size: 10.5pt
+  leading: 13.5pt
+  colour: default-text-colour
+  align: justify
+  space-after: 6pt
+  hyphenate: true
+
+title:
+  font: default-sans-font
+  colour: default-heading-colour
+  size: 30pt
+  leading: 34pt
+  space-after: 20pt
+
+block:
+  padding: 6pt
+  border-width: 0pt
+  heading:
+    font: default-sans-font
+    colour: default-heading-colour
+    levels:
+      - { size: 30pt, leading: 34pt, space-before: 0pt,  space-after: 22pt }
+      - { size: 28pt, leading: 32pt, space-before: 0pt,  space-after: 22pt }
+      - { size: 16pt, leading: 19pt, space-before: 20pt, space-after: 6pt }
+      - { size: 12.5pt, leading: 15pt, space-before: 14pt, space-after: 4pt }
+      - { size: 11pt, leading: 13.5pt, space-before: 10pt, space-after: 3pt }
+      - { size: 10.5pt, leading: 13.5pt, space-before: 8pt, space-after: 3pt }
+    chapter:
+      label: "CHAPTER {n}"
+      label-size: 11pt
+      label-gap: 10pt
+      drop: 60pt
+      start: recto
+
+  code:
+    font: default-mono-font
+    size: 9pt
+    leading: 11pt
+    background: default-code-background
+    space-after: 8pt
+    padding: 4pt
+    highlight: bw
+
+  list: { indent: 16pt, space: 2pt }
+
+  admonition:
+    padding: 8pt
+    bar-width: 0pt
+    background: box-grey
+    font: default-sans-font
+    note-icon: circle-info
+    tip-icon: lightbulb
+    important-icon: circle-exclamation
+    warning-icon: triangle-exclamation
+    caution-icon: triangle-exclamation
+    label:
+      text-transform: none
+    kinds:
+      note:      { colour: default-note-colour }
+      tip:       { colour: default-tip-colour }
+      important: { colour: default-important-colour }
+      warning:   { colour: default-warning-colour }
+      caution:   { colour: default-caution-colour }
+
+  sidebar:
+    background: box-grey
+    padding: 10pt
+
+  quote:
+    bar-colour: "#999999"
+    bar-width: 1.5pt
+
+  table:
+    font: default-sans-font
+    border-colour: default-rule-colour
+    border-width: 0.5pt
+    padding: 3pt
+    header-background: "#ffffff"
+    stripes: none
+    frame: ends
+    grid: rows
+    caption:
+      align: left
+      style: bold
+
+  image:
+    align: center
+    width: 100%
+    caption:
+      font: default-sans-font
+      size: 8.5pt
+      leading: 10.5pt
+      colour: default-text-colour
+      gap: 4pt
+      align: left
+      numbering: chapter
+      separator: "-"
+
+index:
+  columns: 2
+  column-gap: 8mm
+
+footnote:
+  size: 8.5pt
+  leading: 10.5pt
+
+header:
+  font: default-sans-font
+  size: 8.5pt
+  colour: default-text-colour
+  recto: { left: "", center: "", right: "" }
+  verso: { left: "", center: "", right: "" }
+
+footer:
+  font: default-sans-font
+  size: 8.5pt
+  colour: default-text-colour
+  distance: 12mm
+  first-page: hide
+  verso: { left: "{page-number} | {section-title}", center: "", right: "" }
+  recto: { left: "", center: "", right: "{section-title} | {page-number}" }
+
+title-page:
+  top: 150pt
+  title-size: 34pt
+  title-leading: 38pt
