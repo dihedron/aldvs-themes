@@ -14,6 +14,13 @@
       "description": "A technical-book look: Crimson Pro text, condensed sans headings, grey admonitions, folio in the foot.",
       "url": "https://raw.githubusercontent.com/dihedron/aldvs-themes/main/themes/oreilly-1.1.0.zip",
       "sha256": "2457c520dae73b1a378d56997f7258a4c2f5c76cf501f2d2257e68d6cc10940e"
+    },
+    {
+      "name": "oreilly",
+      "version": "1.1.1",
+      "description": "A technical-book look: Crimson Pro text, condensed sans headings, grey admonitions, folio in the foot.",
+      "url": "https://raw.githubusercontent.com/dihedron/aldvs-themes/main/themes/oreilly-1.1.1.zip",
+      "sha256": "4f53c14bcbc34f3d12e1790b5e89371e1d42451f8cfd24715f411820cb790111"
     }
   ]
 }
