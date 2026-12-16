@@ -29,3 +29,11 @@ Known gaps against the printed look are listed as aldvs backlog item B-54.
 ## Release a version
 
 Add `source/<theme>/vX.Y.Z/`, run `./build.sh`, commit the zips and `themes.json`.
+
+## Versions
+
+| Version | Needs aldvs | Change |
+| --- | --- | --- |
+| 1.1.1 | the release after 0.18.0 | centred table headers (`header-align`), covers fill the page (`cover-fit`) |
+| 1.1.0 | 0.18.0 | admonition icons, chapter numbering, mirrored margins |
+| 1.0.0 | 0.16 | first version |
