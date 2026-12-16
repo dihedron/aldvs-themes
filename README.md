@@ -34,6 +34,7 @@ Add `source/<theme>/vX.Y.Z/`, run `./build.sh`, commit the zips and `themes.json
 
 | Version | Needs aldvs | Change |
 | --- | --- | --- |
+| 1.1.2 | the release after 0.18.1 | figure captions centred under the picture |
 | 1.1.1 | the release after 0.18.0 | centred table headers (`header-align`), covers fill the page (`cover-fit`) |
 | 1.1.0 | 0.18.0 | admonition icons, chapter numbering, mirrored margins |
 | 1.0.0 | 0.16 | first version |
