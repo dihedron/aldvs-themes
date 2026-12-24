@@ -28,6 +28,13 @@
       "description": "A technical-book look: Crimson Pro text, condensed sans headings, grey admonitions, folio in the foot.",
       "url": "https://raw.githubusercontent.com/dihedron/aldvs-themes/main/themes/oreilly-1.1.2.zip",
       "sha256": "f070de28a8feb5e0f88d2aa794c18e02ac6852fc16614b69421456d73866b78e"
+    },
+    {
+      "name": "sidera",
+      "version": "1.0.0",
+      "description": "An Aldine book in sidera's navy, for the manuals of sidera, its plugins and its modules.",
+      "url": "https://raw.githubusercontent.com/dihedron/aldvs-themes/main/themes/sidera-1.0.0.zip",
+      "sha256": "85ca4902d7959758bcbe15045754d692675e57a7ba84f0bee66f70619c8275bb"
     }
   ]
 }

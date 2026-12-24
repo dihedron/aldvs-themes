@@ -21,8 +21,9 @@ aldvs document compile -f pdf --theme-dir https://raw.githubusercontent.com/dihe
 | Theme | Description |
 | --- | --- |
 | `oreilly` | Technical-book interior: 7 x 9.1875 in, justified Crimson Pro text, Fira Sans Condensed headings, Ubuntu Mono listings, grey admonitions, folio and section title in the foot. Inspired by the look of O'Reilly books; no artwork or trademark of O'Reilly Media is included. |
+| `sidera` | The manuals of sidera, its plugins and its modules: the Aldine theme of the aldvs manual on A4 pages, justified Cardo, black ink and sidera's navy (#141B3C) for marks, links and admonitions, the sidera logo in navy in the running head, the title in the running foot, chapters on a right hand page. |
 
-Fonts: Crimson Pro and Fira Sans Condensed (SIL OFL 1.1), Ubuntu Mono (Ubuntu Font Licence 1.0); the licence texts are in each `fonts/` directory.
+Fonts: Crimson Pro and Fira Sans Condensed (SIL OFL 1.1), Ubuntu Mono (Ubuntu Font Licence 1.0) for `oreilly`; Cardo (SIL OFL 1.1) for `sidera`. The licence texts are in each `fonts/` directory.
 
 Known gaps against the printed look are listed as aldvs backlog item B-54.
 
@@ -38,3 +39,9 @@ Add `source/<theme>/vX.Y.Z/`, run `./build.sh`, commit the zips and `themes.json
 | 1.1.1 | the release after 0.18.0 | centred table headers (`header-align`), covers fill the page (`cover-fit`) |
 | 1.1.0 | 0.18.0 | admonition icons, chapter numbering, mirrored margins |
 | 1.0.0 | 0.16 | first version |
+
+`sidera`:
+
+| Version | Needs aldvs | Change |
+| --- | --- | --- |
+| 1.0.0 | 0.21.0 | first version |
