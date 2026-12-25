@@ -35,6 +35,13 @@
       "description": "An Aldine book in sidera's navy, for the manuals of sidera, its plugins and its modules.",
       "url": "https://raw.githubusercontent.com/dihedron/aldvs-themes/main/themes/sidera-1.0.0.zip",
       "sha256": "85ca4902d7959758bcbe15045754d692675e57a7ba84f0bee66f70619c8275bb"
+    },
+    {
+      "name": "sidera",
+      "version": "1.0.1",
+      "description": "An Aldine book in sidera's navy, for the manuals of sidera, its plugins and its modules.",
+      "url": "https://raw.githubusercontent.com/dihedron/aldvs-themes/main/themes/sidera-1.0.1.zip",
+      "sha256": "85e670edea0d48aa64612e9ad90d81137cbc49d86ed8ae159ed58c0494777200"
     }
   ]
 }
