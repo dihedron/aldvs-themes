@@ -44,4 +44,5 @@ Add `source/<theme>/vX.Y.Z/`, run `./build.sh`, commit the zips and `themes.json
 
 | Version | Needs aldvs | Change |
 | --- | --- | --- |
+| 1.0.1 | 0.21.0 | the new sidera logo: an S-shaped course ending on a star |
 | 1.0.0 | 0.21.0 | first version |

@@ -1,0 +1,44 @@
+# The look of the sidera manuals: the Aldine theme of the aldvs manual
+# (github.com/dihedron/aldvs, docs/manual/theme), on A4 pages as raphael has it,
+# one serif face (Cardo, after the types of Griffo and Aldus, SIL OFL 1.1, in
+# fonts/ with its licence and checksums), black ink on white paper, and
+# sidera's navy (#141B3C) where the Aldine books put their rubric red.
+# tag::manifest[]
+name: sidera
+version: 1.0.1
+description: An Aldine book in sidera's navy, for the manuals of sidera, its plugins and its modules.
+author: Andrea Funtò <dihedron.dev@gmail.com>
+extends: default
+# end::manifest[]
+
+# tag::fonts[]
+fonts:
+  cardo:
+    regular: Cardo-Regular.ttf
+    bold: Cardo-Bold.ttf
+    italic: Cardo-Italic.ttf
+# end::fonts[]
+
+# The names the default theme uses, set again: everything that takes them follows.
+# tag::colours[]
+colours:
+  ink: "#1b1a18"
+  navy: "#141B3C"
+  paper-tint: "#f4f1ea"
+  rule: "#b9b1a3"
+  muted: "#6b665c"
+  default-text-colour: ink
+  default-heading-colour: ink
+  default-code-background: paper-tint
+  default-rule-colour: rule
+  default-border-colour: rule
+  default-note-colour: navy
+  default-tip-colour: navy
+  default-important-colour: navy
+  default-warning-colour: navy
+  default-caution-colour: navy
+  default-link-colour: navy
+  default-muted-colour: muted
+# end::colours[]
+
+pdf: pdf.yaml
