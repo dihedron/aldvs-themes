@@ -44,6 +44,7 @@ Add `source/<theme>/vX.Y.Z/`, run `./build.sh`, commit the zips and `themes.json
 
 | Version | Needs aldvs | Change |
 | --- | --- | --- |
+| 1.1.3 | 0.21.0 | the star of the logo is turned by 14 degrees |
 | 1.1.2 | 0.21.0 | the S of the logo is as thin again as in 1.1.0 |
 | 1.1.1 | 0.21.0 | the S of the logo is thicker, and its halves are alike |
 | 1.1.0 | 0.21.0 | the logo of 2026-12-27, a star with an S cut out of it; its drawing for small sizes in the running head |
